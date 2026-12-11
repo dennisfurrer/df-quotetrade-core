@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t">
+  <title id="t">Quote mark over a candlestick chart</title>
+  <defs>
+    <!-- One quote stroke: a round head at 0,0 with a pointed tail rising to the upper right. -->
+    <path id="q" d="M-22 0A22 22 0 1 0 0-22L15-54L-9-41Q-22-31-22 0Z"/>
+  </defs>
+  <rect x="1" y="1" width="254" height="254" rx="40" fill="#0b0e11" stroke="#222629" stroke-width="2"/>
+  <!-- Trend line, behind the candles -->
+  <polyline points="26,214 76,194 140,166 204,114 230,78" fill="none" stroke="#7d858f" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="223" y="71" width="14" height="14" fill="#f2f4f5"/>
+  <!-- Candles: wicks, then bodies -->
+  <g stroke-width="5" stroke-linecap="butt">
+    <line x1="44" y1="174" x2="44" y2="226" stroke="#ff7a8a"/>
+    <line x1="76" y1="162" x2="76" y2="216" stroke="#5cf2c4"/>
+    <line x1="108" y1="154" x2="108" y2="208" stroke="#ff7a8a"/>
+    <line x1="140" y1="130" x2="140" y2="198" stroke="#5cf2c4"/>
+    <line x1="172" y1="108" x2="172" y2="178" stroke="#5cf2c4"/>
+    <line x1="204" y1="80" x2="204" y2="152" stroke="#5cf2c4"/>
+  </g>
+  <g>
+    <rect x="33" y="186" width="22" height="28" rx="2" fill="#ff7a8a"/>
+    <rect x="65" y="172" width="22" height="34" rx="2" fill="#5cf2c4"/>
+    <rect x="97" y="166" width="22" height="28" rx="2" fill="#ff7a8a"/>
+    <rect x="129" y="142" width="22" height="42" rx="2" fill="#5cf2c4"/>
+    <rect x="161" y="120" width="22" height="44" rx="2" fill="#5cf2c4"/>
+    <rect x="193" y="92" width="22" height="48" rx="2" fill="#5cf2c4"/>
+  </g>
+  <!-- Quote mark -->
+  <g fill="#f2f4f5">
+    <use href="#q" x="58" y="96"/>
+    <use href="#q" x="112" y="96"/>
+  </g>
+</svg>
