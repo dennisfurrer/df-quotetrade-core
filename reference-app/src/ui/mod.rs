@@ -7,10 +7,12 @@ use leptos_router::components::A;
 use crate::state::use_app;
 use crate::wallet;
 
+mod risk;
 mod shell;
 pub mod skeleton;
 pub mod watch;
 
+pub use risk::RiskNotice;
 pub use shell::{Logo, StatusBar};
 pub use watch::Picker;
 
@@ -36,12 +38,14 @@ pub fn Toasts() -> impl IntoView {
     }
 }
 
-/// Connect wallet button, or the connected wallet with a disconnect button.
+/// Connect wallet button, or the connected wallet with a disconnect button. The button first opens
+/// the risk notice; the wallet is asked only after the notice is accepted.
 #[component]
 pub fn Connect() -> impl IntoView {
     let app = use_app();
     let busy = RwSignal::new(false);
-    let connect = move |_| {
+    let notice = RwSignal::new(false);
+    let connect = move |()| {
         busy.set(true);
         leptos::task::spawn_local(async move {
             match wallet::connect(None).await {
@@ -67,11 +71,12 @@ pub fn Connect() -> impl IntoView {
                 <button class="small ghost" on:click=disconnect>"Disconnect"</button>
             }.into_any(),
             None => view! {
-                <button class="primary small" disabled=move || busy.get() on:click=connect>
+                <button class="primary small" disabled=move || busy.get() on:click=move |_| notice.set(true)>
                     {move || if busy.get() { "Connecting" } else { "Connect wallet" }}
                 </button>
             }.into_any(),
         }}
+        <RiskNotice open=notice on_accept=connect />
     }
 }
 
