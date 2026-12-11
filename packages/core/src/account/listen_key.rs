@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The listen key the private stream is opened with (`/api/v2/userDataStream`): made with
 //! `POST {}`, kept alive with `PUT`, closed with `DELETE`, each signed over its body and none
 //! timestamped. It needs a key with READ permission (a session's token is refused here).

@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! secp256k1 for Ethereum keys: a private key and its address, a 65-byte recoverable signature
 //! (`r, s, v`, `v` 27 or 28, as wallets write it), signing a 32-byte hash deterministically
 //! (RFC 6979, as viem and eth_account do, so the same key and hash give the same bytes), and

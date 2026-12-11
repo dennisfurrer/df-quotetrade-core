@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Run as wasm in Node (`just web`), the feed on Node's own `WebSocket`, against a websocket server
 //! on 127.0.0.1 started from the test (`server.js`). Its quote frames were recorded from the venue's
 //! liquidity socket (`fixtures/liquidity_eth.txt`).

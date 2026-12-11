@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Whole journeys through `Client` against a fake venue that checks every signature the way the
 //! venue does: the wallet's over its challenge, and the session's HMAC over each call's raw query
 //! and body. Nothing leaves the process.

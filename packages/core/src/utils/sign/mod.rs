@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Signing primitives: HMAC over a call's exact bytes (every account call), a [`Signer`] for keys
 //! the venue verifies some other way, paired keys, and for the wallet sign-in keccak, EIP-191
 //! message hashing, secp256k1 keys and signatures, and the wallet.

@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! EIP-191 messages (`personal_sign`), what a wallet signs to sign in: the challenge's exact text
 //! behind `"\x19Ethereum Signed Message:\n"` and its length in bytes, hashed with keccak.
 

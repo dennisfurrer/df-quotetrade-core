@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Where to deposit (`GET /api/getDepositAddress`, public), and the ERC-20 `transfer` the wallet
 //! sends there. The answer names the chain; use the address it gives, never one copied from
 //! elsewhere. Retrieving an address moves nothing.

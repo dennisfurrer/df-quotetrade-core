@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! What a client holds to sign an account's calls: nothing (`()`, a reader), or a [`Key`]: the
 //! value sent as `X-MBX-APIKEY` and what signs.
 //!

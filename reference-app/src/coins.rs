@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Market logos, from the map `icons/build.py` writes: CoinMarketCap's logo for crypto markets,
 //! Hyperliquid's for the stocks, commodities, currencies and indices it lists, and Financial
 //! Modeling Prep's for other stocks and funds.

@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The wallet that signs in: the account's login address, which signs the venue's challenge with
 //! `personal_sign`. A browser app wraps the user's wallet; a native program may hold the key
 //! itself ([`LocalWallet`]). What it signs is recovered before it is sent, so a wallet that signed

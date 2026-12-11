@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 // Ethereum wallet bridge: finds wallets through EIP-6963 (and window.ethereum when none announce
 // themselves), connects one, and asks it to sign a message or send a transaction. The app builds
 // the messages and transactions and checks the signatures.

@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Arithmetic on decimals: a sum or a difference exact, a product exact to eighteen places, a
 //! quotient kept to the places asked, and `None` where a figure would pass what a `Dec` holds.
 

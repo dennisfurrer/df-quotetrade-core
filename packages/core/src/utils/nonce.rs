@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Millisecond nonces and timestamps. The venue's REST nonce check accepts every value today, so a
 //! nonce is neither replay protection nor idempotency (the docs say so); it is still sent, fresh
 //! and rising, as the docs ask. One counter per client hands out the clock's milliseconds, moved

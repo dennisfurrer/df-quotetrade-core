@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The last 24 hours of each market a page shows, read once per visit: hourly bars from the
 //! reference market the venue maps it to (`markets::market_bars`), and a ticker read for markets
 //! the shared live feed does not follow. Reads run four at a time, in the order pages ask.

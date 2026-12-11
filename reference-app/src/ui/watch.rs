@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Market rows shared by the rail, the picker and the markets page: the logo, symbol and name, a
 //! line of the last 24 hours, the price and the 24 hour change. Prices of the top markets come from
 //! the shared live feed, other markets' from a ticker read.

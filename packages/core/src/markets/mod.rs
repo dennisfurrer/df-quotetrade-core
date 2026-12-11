@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! What is listed and what it quotes: every public read of Quote.Trade's API, as plain rows and
 //! free functions over any [`crate::client::Transport`]. Nothing is signed (but the prompt API's
 //! chart reads) and nothing is cached here; a program keeps what it read.

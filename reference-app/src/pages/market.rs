@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Market page: the live ladder of quotes by size, mids since the page opened, the all-in price at
 //! several sizes, the order ticket, API-managed orders and the account's orders on the market.
 

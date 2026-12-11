@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Run as wasm in Node (`just web`), through Node's own `fetch`. `data:` URLs answer without any
 //! network; a server on 127.0.0.1 started from the test (`echo.js`) hands back what it was sent; a
 //! port nothing listens on is no answer.

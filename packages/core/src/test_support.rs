@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! What the unit tests share: running a future without a runtime, a [`Transport`] that answers
 //! from a recording, an [`Http`] wire that answers from a queue, recorded venue answers, and the
 //! test keys. Nothing leaves the process.

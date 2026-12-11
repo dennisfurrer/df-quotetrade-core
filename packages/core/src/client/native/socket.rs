@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The websocket for native programs: a [`Feed`] carries one [`crate::live::Session`] over
 //! tokio-tungstenite and hands back [`crate::live::Event`]s, each frame's text beside it when
 //! asked. What is wanted is subscribed again on every open; frames go out as the session's rate

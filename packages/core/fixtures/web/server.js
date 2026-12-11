@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 // A websocket server for the feed's tests, on 127.0.0.1 in Node: node:http's `upgrade`, the
 // RFC 6455 handshake, and text frames both ways (client frames unmasked). It answers a close
 // and a protocol ping, and nothing else on its own: the test accepts, reads, sends and closes.

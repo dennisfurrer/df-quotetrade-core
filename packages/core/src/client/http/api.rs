@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The venue's REST API behind one rate-limit gate, the part of a [`crate::client::Client`] that
 //! calls out. Every request passes the gate and the meter; the [`Http`] underneath knows nothing
 //! of hosts.

@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Reading the venue's answers leniently where it is loose: a list it writes as `null`, an id it
 //! writes as a number in one answer and a string in another, a flag it writes as `"false"` or
 //! `1`, a whole number in a string.

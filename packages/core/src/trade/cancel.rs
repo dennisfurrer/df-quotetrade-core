@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Cancels one order (`DELETE /api/v2/order`, a signed JSON body with a fresh nonce): a regular
 //! order still working, or a managed parent (which cancels its list when it is a list's leg).
 //!

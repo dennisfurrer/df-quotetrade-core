@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Reads BTC's listing and quotes from Quote.Trade (or `-- ETH`), and prints the all-in price and
 //! the unsigned market aggressive order for a $100 buy. Nothing is signed or sent.
 

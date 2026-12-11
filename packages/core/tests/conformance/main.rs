@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Every signature this crate makes, held to what other implementations make from the same inputs:
 //! viem's `personal_sign` for the wallet sign-in and Node's HMAC for account calls
 //! (`vectors/node.json`, made by `vectors/gen/gen.cjs`), and the venue's own signing examples.

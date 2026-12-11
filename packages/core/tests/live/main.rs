@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Against Quote.Trade, read only: every public read and the liquidity stream, each held against
 //! the shape of its recording. Run by hand with `just live`.
 

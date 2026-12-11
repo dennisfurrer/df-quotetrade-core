@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Moving money.
 //!
 //! - [`deposit`]: where to send a stablecoin (`GET /api/getDepositAddress`), and the ERC-20

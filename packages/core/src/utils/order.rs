@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The enums orders are described by, as the venue writes them. The REST answers use names
 //! (`FILLED`, `FILL_OR_KILL`); the private stream uses FIX codes (`"2"` for filled, `"4"` for
 //! fill or kill). Each enum reads both, and a value it does not know is kept as

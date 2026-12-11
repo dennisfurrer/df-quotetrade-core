@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Linked orders (`/api/v3/orderList`), each leg a managed order, in flat fields:
 //!
 //! - **OCO**: two legs on one side and quantity, `above` and `below`; the one that triggers

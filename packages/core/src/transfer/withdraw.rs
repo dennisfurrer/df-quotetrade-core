@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! A withdrawal request, made one of two ways, each paid to the account's registered wallet:
 //!
 //! - through the API (`POST /api/v2/sendWithdrawRequest`, signed, with a fresh nonce): [`withdraw`];

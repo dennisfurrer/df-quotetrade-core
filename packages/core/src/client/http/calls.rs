@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The [`Transport`] every read and send goes through, the [`Call`] it carries (a path under the
 //! REST root, its query and its JSON body in order, whether it is signed and which fresh values
 //! the client adds), and reading the venue's answer: the value asked for, or its refusal.

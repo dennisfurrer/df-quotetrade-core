@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 // Candle chart bridge over TradingView Lightweight Charts (lightweight-charts.js, Apache-2.0).
 // The app reads the bars with the SDK and hands them over as JSON text of
 // [[timeMs, "open", "high", "low", "close", "volume"], ...]; prices become numbers here only to be

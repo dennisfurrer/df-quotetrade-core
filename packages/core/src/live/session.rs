@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! One connection's state with no socket and no clock: the socket's owner hands in what happened
 //! and when, and sends what comes back. It keeps what is wanted (symbols on the liquidity socket, a
 //! listen key on the account socket) and subscribes it on every socket; holds frames back to a

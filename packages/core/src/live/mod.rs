@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The websockets without the socket: the frames sent and received, each connection's state, what
 //! a feed hands back, and the latest quotes kept. Each piece is sans-IO and stands alone: an app
 //! that runs its own socket sends [`request`] frames, reads with [`decode`] and keeps quotes with

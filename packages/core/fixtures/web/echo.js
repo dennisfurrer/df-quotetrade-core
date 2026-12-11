@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 // An HTTP server for the fetch tests, on 127.0.0.1 in Node: it answers one request with what it
 // was sent (its method, path, headers and body) as JSON, then stops listening.
 

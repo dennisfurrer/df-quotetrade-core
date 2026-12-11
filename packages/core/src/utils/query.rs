@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The query encoding signatures cover: JavaScript's `encodeURIComponent` (`BTC/USD` is
 //! `BTC%2FUSD`, as the docs' signed examples write it). The signature covers the encoded bytes, so
 //! the request carries exactly the string that was signed.

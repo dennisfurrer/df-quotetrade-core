@@ -1,6 +1,14 @@
 > [!CAUTION]
 > **THIS IS A TEST INTEGRATION. DO NOT USE THIS SDK IN A PRODUCTION APPLICATION. THIS REPOSITORY IS NOT AN ENDORSEMENT OF QUOTE.TRADE. DO YOUR OWN RESEARCH.**
 
+> [!WARNING]
+> **UNVERIFIED AND UNAUDITED. USE AT YOUR OWN RISK.**
+>
+> - This repository is only a proof of concept of how a Rust interface to Quote.Trade can be built.
+> - The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself. This includes their security.
+> - Nothing in this repository is an endorsement of, or a testimonial for, the Quote.Trade project, its founders or their technology.
+> - Any funds you send through this code or to Quote.Trade are at your own risk.
+
 <p align="center">
   <a href="https://dfurrer.com">
     <picture>

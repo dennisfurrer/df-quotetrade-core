@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Markets page: a heading with the kind filter beside the best ranked market's live quote, the
 //! four best ranked markets as tiles, then the catalog by rank, filtered by kind and search, 25
 //! rows at a time. Each row shows the price, the 24 hour change and a line of the

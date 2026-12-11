@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Figures the venue writes as bare JSON numbers: the liquidity stream's prices and cumulative
 //! quantities (`47365.86`), the paper balances (`1000.0`), an exponent now and then (`5.25E-6`).
 //! Each is read exactly through its shortest decimal spelling and an exponent is moved into the

@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Where Quote.Trade is: its REST root and its websocket. Every host is a field, so a program may
 //! put a proxy in front of one, or point a test at a fake venue. The venue serves CORS on its REST
 //! root (any origin, the `signature` and `X-MBX-APIKEY` headers allowed), so a page calls it

@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! API-managed parents (`POST /api/v2/order` with `apiManaged: true`): the API holds the parent
 //! and submits executable children through the quote path when its condition is met; the engine
 //! sees only the children. An acknowledgement means the parent was accepted, not that anything

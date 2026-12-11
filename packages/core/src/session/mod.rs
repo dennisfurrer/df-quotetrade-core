@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The wallet sign-in: the venue's challenge, signed by the login wallet with `personal_sign`,
 //! registers a new wallet or logs a known one on, and gives a session (a `requestToken` and its
 //! HMAC-SHA256 `requestSecret`) that signs the account's calls like an API key.

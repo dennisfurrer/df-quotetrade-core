@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! Staking, which the venue takes as orders (`POST /api/v2/order` with `stake: 1` and
 //! `liquidityOrder: 1`, a key that may trade): a buy of the funding asset stakes it for a term; a
 //! sell of a 24-hour stake's symbol (`STAKE_USDC_24H`) redeems it. Longer terms cannot be redeemed

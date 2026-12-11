@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 """Compares this crate's copies of the shared utils with the same files in the other df-core crates.
 
 df-hyperliquid-core, df-lighter-core, df-aster-core and df-quotetrade-core each keep their own copy of

@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! The venue's rate limits as this client keeps to them: the order limit it advertises, and the
 //! gate a 429, a 418 or the firewall's 403 closes. No clock and no I/O: every call is handed the
 //! time.

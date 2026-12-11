@@ -1,3 +1,4 @@
+// WARNING: Proof of concept only. The author has not verified or audited this code, its integration with Quote.Trade, or Quote.Trade itself, including their security. Not an endorsement of Quote.Trade, its founders or their technology. Use at your own risk.
 //! A fake venue: answers from the recorded fixtures, checks each signed call's HMAC against the
 //! session it names, and checks the wallet's signature over the challenge it gave.
 
