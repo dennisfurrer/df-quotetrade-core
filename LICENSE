@@ -1,0 +1,104 @@
+df-quotetrade-core License
+
+Copyright (c) 2026 Dennis Furrer. All rights reserved.
+
+1. Definitions
+
+"Software" means the source code, documentation, tests, test vectors,
+fixtures, the reference app and every other file in this repository, in
+whole or in part, and any work based on or derived from any of them.
+
+"Licensor" means Dennis Furrer.
+
+"You" means any natural person, company or other organisation that uses,
+copies, modifies, runs or distributes the Software.
+
+"Commercial use" means any use of the Software for payment, profit or any
+other commercial advantage, direct or indirect. This includes, without
+limitation:
+  (a) any use by or on behalf of a company or other organisation, including
+      internal use;
+  (b) using the Software in, or to build, operate or support, a product or
+      service that is sold, licensed, offered or provided to others;
+  (c) using the Software to trade, to place or manage orders, or to move
+      funds for profit or for another person; and
+  (d) selling, licensing or otherwise distributing the Software for payment.
+
+"Written agreement" means a contract signed by the Licensor and You that
+expressly grants You the right to commercial use of the Software.
+
+2. Acceptance
+
+By using, copying, modifying, running or distributing the Software, You
+accept this license. If You do not accept it, You may not do any of these
+things.
+
+3. Permitted use
+
+Subject to this license, You may view, copy, run and modify the Software
+for personal, non-commercial purposes only. You may share unmodified or
+modified copies with others only free of charge, only for non-commercial
+purposes, and only with this license and the copyright notice included in
+full. You may not grant anyone rights that are wider than this license.
+
+4. Commercial use
+
+Commercial use of the Software is not permitted unless You have a written
+agreement with the Licensor. The written agreement sets the scope, term and
+price of that use. Without a written agreement, no right to commercial use
+is granted, whether by this license, by implication, by conduct or by any
+other means.
+
+5. Contractual penalty for use in breach of this license
+
+If You make commercial use of the Software without a written agreement, or
+otherwise use the Software in breach of this license, You must pay the
+Licensor a contractual penalty of USD 10,000 (ten thousand United States
+dollars) for each calendar day on which such use takes place.
+
+A calendar day is one day of the Gregorian calendar, running from 00:00:00
+to 23:59:59 Coordinated Universal Time (UTC). Any use during a calendar
+day, however short, counts as use on that whole calendar day.
+
+Where the Software is used in breach of this license by or on behalf of an
+organisation, the organisation and each person who carries out or directs
+that use are liable for the penalty jointly and severally.
+
+Paying the penalty does not grant a license and does not end the breach.
+The Licensor may in addition require that the use stop, and may claim any
+damage that exceeds the penalty, and any other remedy available by law.
+
+6. No warranty
+
+The Software is provided "as is", without warranty of any kind, express or
+implied, including the warranties of merchantability, fitness for a
+particular purpose and non-infringement. The Software sends orders and
+moves funds on a live exchange; You use it at Your own risk.
+
+7. Limitation of liability
+
+To the extent permitted by law, the Licensor is not liable for any claim,
+loss or damage, including trading losses, lost funds or lost profits,
+arising from or in connection with the Software or its use.
+
+8. Third-party files
+
+Files in this repository that carry their own license, such as
+reference-app/public/LIGHTWEIGHT-CHARTS-LICENSE.txt and
+reference-app/public/LUCIDE-LICENSE.txt, remain under those licenses for
+the parts they cover.
+
+9. Governing law and jurisdiction
+
+This license is governed by the substantive law of Switzerland, excluding
+its conflict of law rules. The exclusive place of jurisdiction for any
+dispute arising from or in connection with this license or the Software is
+Zurich, Switzerland.
+
+10. Severability
+
+If any provision of this license is held invalid or unenforceable, the rest
+of the license remains in force, and the invalid provision is to be
+replaced by a valid provision that comes closest to its purpose.
+
+For a written agreement, contact the Licensor through https://dfurrer.com.

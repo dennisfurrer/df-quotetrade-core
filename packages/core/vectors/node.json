@@ -1,0 +1,163 @@
+{
+  "made_by": "vectors/gen/gen.cjs, viem 2.57.7, node v22.14.0",
+  "personal": [
+    {
+      "label": "df-quotetrade-core wallet",
+      "address": "0xA8ea3EaDdb65De2dC7110907ba7186AD870b2Deb",
+      "message": "Sign auth token: 1793793600000-4f2a9c",
+      "signature": "0x5fb9332353cbc0f492714136d2d4d570b94d1a4c73af0bb5c259e6d55d8d57e07791314a316307b644b0eeed59ccb02eb3d5d56c5d9b57f8dad1a3aae91dce1d1b"
+    },
+    {
+      "label": "df-quotetrade-core wallet",
+      "address": "0xA8ea3EaDdb65De2dC7110907ba7186AD870b2Deb",
+      "message": "Sign auth token: 0",
+      "signature": "0xa258a3e18349e51a93eea57bc70739a358d0f28ff40509c365353e39e79f76175d906f59b08dbeda828db887ca9431b87b4ab27994cd36a94fd31dad0a0751451b"
+    },
+    {
+      "label": "df-quotetrade-core wallet",
+      "address": "0xA8ea3EaDdb65De2dC7110907ba7186AD870b2Deb",
+      "message": "Sign auth token: a much longer challenge, with punctuation: ;/?&=+ and an ümlaut",
+      "signature": "0x9dcb5e09f3786e6f2aa8be49bcb8b5ef102b97e70fc3f65d0125d5f496e3cb035f64f722e8beccb1e6611827d53de960a985ff4f162d9eca7dd0ff09b6845f511c"
+    },
+    {
+      "label": "df-quotetrade-core second wallet",
+      "address": "0xc477C7130B4F49efc5705b4898Ff119d4963775D",
+      "message": "Sign auth token: 1793793600000-4f2a9c",
+      "signature": "0xcebe3ca34f302895c9142aecf23e044b846952f5e58fea407cb2046c6e9e75130c708eadb896e4f2ac6f5b41eeeba7b71e32e3bcc84d3c9d312e160ff8d645dd1c"
+    },
+    {
+      "label": "df-quotetrade-core second wallet",
+      "address": "0xc477C7130B4F49efc5705b4898Ff119d4963775D",
+      "message": "Sign auth token: 0",
+      "signature": "0x6e3d194ec78799ac11ac5500721766138e8cfce1a7cb9632c98cc6f5d980ca3325f67793ad64570e346ebeee6a51d29992a0564d9245b3a228a73fa81b0bf9941c"
+    },
+    {
+      "label": "df-quotetrade-core second wallet",
+      "address": "0xc477C7130B4F49efc5705b4898Ff119d4963775D",
+      "message": "Sign auth token: a much longer challenge, with punctuation: ;/?&=+ and an ümlaut",
+      "signature": "0x5d63aaa28bf94541c1cc518f926c31f0dbf8893be17b00fa59197600853164e413c6782fe59a52eab08dca2533f732e8f38e97e432de908ea56374d395849e7c1b"
+    }
+  ],
+  "hmac": [
+    {
+      "algorithm": "sha256",
+      "secret": "docs-test-secret",
+      "payload": "",
+      "signature": "48802012fdd93a17a320ebeafa062e1f76d9c5db1601c96188f3a7cd626fb62a"
+    },
+    {
+      "algorithm": "sha256",
+      "secret": "docs-test-secret",
+      "payload": "{}",
+      "signature": "118e04cf8b48b9e63434c09b69d3546f78f26acd4acd19152d6c1cbed03b51d6"
+    },
+    {
+      "algorithm": "sha256",
+      "secret": "docs-test-secret",
+      "payload": "{\"symbol\":\"BTC\",\"side\":\"BUY\",\"type\":\"MARKET\",\"quantity\":\"0.001\",\"timestamp\":1793793600000,\"nonce\":1793793600000}",
+      "signature": "3a68e7fefd25cf003fc3a2db1a15ad7558a133545e45e01490a2f05a5fe64cb0"
+    },
+    {
+      "algorithm": "sha256",
+      "secret": "docs-test-secret",
+      "payload": "symbol=BTC%2FUSD&orderId=12345&timestamp=1793793600000&recvWindow=5000",
+      "signature": "394d6f7208eb8adcbd884e6086f0e37c9911d687a4171400a911480ced430542"
+    },
+    {
+      "algorithm": "sha256",
+      "secret": "docs-test-secret",
+      "payload": "apiManaged=true&limit=50{\"apiManaged\":true}",
+      "signature": "97b195627dc8b4a8c69075c6bb951d8da0ed769ec3048a2b95b80df54ba59677"
+    },
+    {
+      "algorithm": "sha256",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "",
+      "signature": "df75daeb823dc74c381c619d189b7c1d53c9fb0fce724b4952b5aed5c529392b"
+    },
+    {
+      "algorithm": "sha256",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "{}",
+      "signature": "38df69369a4bb676bd6c0af87f567812818670628a02bc19f920de0a7c91aa03"
+    },
+    {
+      "algorithm": "sha256",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "{\"symbol\":\"BTC\",\"side\":\"BUY\",\"type\":\"MARKET\",\"quantity\":\"0.001\",\"timestamp\":1793793600000,\"nonce\":1793793600000}",
+      "signature": "cd13e2b143bd8511e29789ae42c071f3ca8e74cb7cff59af2653e7bd9feec80b"
+    },
+    {
+      "algorithm": "sha256",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "symbol=BTC%2FUSD&orderId=12345&timestamp=1793793600000&recvWindow=5000",
+      "signature": "f5b9750572bcc3a5f9e15be33c2b9c660c263680128680d195d8a83fe0c32200"
+    },
+    {
+      "algorithm": "sha256",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "apiManaged=true&limit=50{\"apiManaged\":true}",
+      "signature": "1443f7769fd4e6e50643b15ba10de3f084fa2adb9c5008a9d949f03533ecc215"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "docs-test-secret",
+      "payload": "",
+      "signature": "e73b03ce1ec83d708c60b66135a63e27f583fa1bc1ccc4236ae0f9c4fe75f0be39c301a04bbed01922e41cd99bb5ac1cc1a4c9a7473ec79a71dac2d88b39d0ff"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "docs-test-secret",
+      "payload": "{}",
+      "signature": "ed885a5786089e3f71afd50ac31eca30faf54f008b81df2cd7f839534072d853dab5435f526b63eb0113275ecc6295fb77a97cc66f5aec17f13a9af3c1c72dfb"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "docs-test-secret",
+      "payload": "{\"symbol\":\"BTC\",\"side\":\"BUY\",\"type\":\"MARKET\",\"quantity\":\"0.001\",\"timestamp\":1793793600000,\"nonce\":1793793600000}",
+      "signature": "9d3031613b7094c66d5fc8cbac3418c4ee31610a85a8353181125e011b88cf53ca5c2a64f3b930cfa4c8e29bf6a55c1b92a43f5e812731017de020c018d900e3"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "docs-test-secret",
+      "payload": "symbol=BTC%2FUSD&orderId=12345&timestamp=1793793600000&recvWindow=5000",
+      "signature": "a014e52a47ef8edad8c6d2f9b5b4e07a4cfbcf0d3cc8d67885f63b6ac0546ea4ada25766fdb20c77984ba98bd6b0bef3cadcc82ff45822a1b80e188f8e1a7b99"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "docs-test-secret",
+      "payload": "apiManaged=true&limit=50{\"apiManaged\":true}",
+      "signature": "e5d18023e03646b52979e66bf94fee64db5376561e32a8a269437874224ff3b4a10e979a196db1992cb1796c93810a222114a68af10a93aa8430b9002b947699"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "",
+      "signature": "b8f89913ae30807c90fbb56d80fe3da6d460c534cccb0338987455e60bda239e1a7f73ddf83a2fa9775a886c98659e102da571703082d36f5ddb7b7b5fadcb25"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "{}",
+      "signature": "ca8793f78926a0e1a8c4860ea53c37356c7d0f6b2835dbf45847034fbac37824a7a02440fa8749344b2ddbe3c97a41ac232bcaf3f93bc0326fc32a14c58034c2"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "{\"symbol\":\"BTC\",\"side\":\"BUY\",\"type\":\"MARKET\",\"quantity\":\"0.001\",\"timestamp\":1793793600000,\"nonce\":1793793600000}",
+      "signature": "1b433e6fe6c4da5232cab771c9c244a4223f627971320e520f8a2ab6e221a75813eea99c081744c4744aa541965d92618ac0d25987bbb6bed17d933e2b274e43"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "symbol=BTC%2FUSD&orderId=12345&timestamp=1793793600000&recvWindow=5000",
+      "signature": "1bc61a8d8668b2efeac52977b54d9702ef6c08fa11a3394db45332f3326091a9566c42edd1d35dd661925fc079fde37bd426c63a8749406755e12198ade7cc8c"
+    },
+    {
+      "algorithm": "sha512",
+      "secret": "4f2a9c1e0b7d6a5f4e3d2c1b0a9f8e7d6c5b4a39281706f5e4d3c2b1a0f9e8d7",
+      "payload": "apiManaged=true&limit=50{\"apiManaged\":true}",
+      "signature": "7a348f683e216817850ebbb1608ee85df1f63253d6f862e5154478f136a407e9156e251a91a990e7cab51eb08a687682850d64c99d6bd703cd4a59e328929ef2"
+    }
+  ]
+}

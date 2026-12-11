@@ -1,0 +1,6 @@
+{"userId":0,"unsubscribe":0,"listenKey":"YOUR_LISTEN_KEY"}
+{"e":"ACCOUNT_UPDATE","E":1742279156668,"T":1742279156668,"a":{"m":"ORDER","B":[{"a":"USDC","wb":"435367.58","aq":"435367.58","u":222,"i":1,"at":"ASSET","ucb":"0.0","uacb":"0.0","uv":"435367.57","up":"0.0","ur":"0.0","m":"1.00","sm":"0.0","su":"0.0","sr":"0.0"}]}}
+{"e":"ORDER_TRADE_UPDATE","E":1742290299907,"is":true,"T":1742207668434,"o":{"s":"BTC/USDC","c":"1742207668436941915","S":"1","o":"2","f":"3","q":"0.02","p":"83506.22","ap":"83506.22","x":"F","X":"2","i":8425490864,"l":"0.02","z":"0.02","L":"83506.22","N":"1","n":"0.00","n2":"0.00","T":1742207668434,"t":298568904,"m":true,"R":false,"si":289,"us":1,"u":222,"ts":0,"h":false,"liq":false,"lv":"0.00","qt":"NULL_VAL"}}
+{"e":"RISK_UPDATE","E":1742290299907,"bpe":"0.0","lr":"0.0","mmv":"0.0","mrv":"0.0","mv":"0.0","oo":"0.0","oor":"0.0","pv":"0.0","rd":"20260129-06:36:30.742","u":95,"um":"0.0","up":"0.0","uv":"0.0"}
+{"id":"status-1","status":200,"result":{"symbol":"BTC/USD","orderId":12345,"orderListId":-1,"clientOrderId":"my-btc-limit","status":"FILLED","type":"LIMIT","side":"BUY","timeInForce":"GTC","price":"66186.24","origQty":"0.000302","executedQty":"0.000302","stopPrice":"0.00","updateTime":1792144800000,"isWorking":false,"accountId":123,"isPaperTrade":false},"rateLimits":[]}
+{"userId":123,"unsubscribe":1,"listenKey":"YOUR_LISTEN_KEY"}
