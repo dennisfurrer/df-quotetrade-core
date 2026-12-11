@@ -11,6 +11,9 @@ use crate::pages::{Access, Funds, MarketPage, Markets, Portfolio, Settings};
 use crate::state::{AppState, Listing, use_listing};
 use crate::ui::{Connect, Logo, StatusBar, Toasts};
 
+/// The line under the top bar. Narrow screens scroll it as a ticker, so a second copy follows it.
+const BANNER: &str = "This is a work-in-progress reference application built only for testing & validation purposes. Do not use it for trading with real funds.";
+
 #[component]
 pub fn App() -> impl IntoView {
     let app = AppState::new();
@@ -39,11 +42,10 @@ pub fn App() -> impl IntoView {
                     <div class="who"><Connect /></div>
                 </header>
                 <div class="banner">
-                    <span>
-                        "This is a reference application built for testing the "
-                        <a href="https://github.com/dennisfurrer/df-quotetrade-core" target="_blank" rel="noopener">"SDK"</a>
-                        "."
-                    </span>
+                    <div class="banner-track">
+                        <span>{BANNER}</span>
+                        <span class="banner-copy" aria-hidden="true">{BANNER}</span>
+                    </div>
                 </div>
                 <div class="body">
                     <main class="main">

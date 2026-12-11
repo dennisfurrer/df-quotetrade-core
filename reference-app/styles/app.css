@@ -3016,16 +3016,28 @@ button.preset[aria-pressed="true"] {
   padding-right: max(calc(var(--gutter) - var(--s2)), calc((100% - var(--frame)) / 2));
 }
 
-/* ---- Footer: status left, source right, in the same frame ---- */
+/* ---- Footer: status left, note centred, source right, in the same frame ---- */
 .status {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   gap: var(--s3);
   padding-left: max(var(--gutter), calc((100% - var(--frame)) / 2));
   padding-right: max(var(--gutter), calc((100% - var(--frame)) / 2));
 }
 
+.status-note {
+  text-align: center;
+  white-space: nowrap;
+  color: var(--short);
+}
+
 .status-repo {
+  display: grid;
+  place-items: center;
+  justify-self: end;
+  width: 28px;
+  height: 28px;
+  margin-right: -6px;
   color: var(--text-2);
 }
 
@@ -3033,8 +3045,10 @@ button.preset[aria-pressed="true"] {
   color: var(--text);
 }
 
-.status-repo {
-  justify-self: end;
+.status-repo svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
 }
 
 /* ---- Market header: fixed widths so the figures do not move as the price changes length ---- */
@@ -5884,5 +5898,59 @@ button.risk-go:disabled {
   .risk-kicker::before,
   .risk-check.on .risk-box {
     animation: none;
+  }
+}
+
+/* ---- Banner: one row; below 1000px the full line does not fit, so it scrolls as a ticker ---- */
+.banner-track {
+  display: flex;
+  flex: none;
+}
+
+.banner-copy {
+  display: none;
+}
+
+@media (max-width: 999px) {
+  .banner {
+    justify-content: flex-start;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .banner-track {
+    animation: banner-tick 32s linear infinite;
+  }
+
+  .banner-track > span {
+    flex: none;
+    padding: 0 48px 0 16px;
+  }
+
+  .banner-copy {
+    display: block;
+  }
+
+  .banner:hover .banner-track,
+  .banner:active .banner-track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes banner-tick {
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 999px) and (prefers-reduced-motion: reduce) {
+  .banner {
+    overflow-x: auto;
+  }
+
+  .banner-track {
+    animation: none;
+  }
+
+  .banner-copy {
+    display: none;
   }
 }
