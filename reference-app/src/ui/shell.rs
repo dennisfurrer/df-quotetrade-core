@@ -6,10 +6,10 @@ use leptos::prelude::*;
 use crate::live::use_majors;
 use crate::state::use_app;
 
-/// Quote.Trade's mark.
+/// The app's mark: a quote mark over a candlestick chart, the same file as the favicon.
 #[component]
 pub fn Logo() -> impl IntoView {
-    view! { <img class="logo" src="/logo.png" alt="" width="34" height="23" /> }
+    view! { <img class="logo" src="/favicon.svg" alt="" width="30" height="30" /> }
 }
 
 /// Bottom bar: the venue host and whether its quotes are live, and the source.
