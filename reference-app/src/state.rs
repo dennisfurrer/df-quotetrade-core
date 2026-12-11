@@ -81,6 +81,14 @@ pub struct AppState {
     /// Incremented after each write so account reads refetch.
     pub revision: RwSignal<u64>,
     pub toasts: RwSignal<Vec<(u64, String, bool)>>,
+    /// Whether the risk notice was accepted in this page load.
+    pub accepted: RwSignal<bool>,
+    /// Whether the risk notice is open.
+    pub notice: RwSignal<bool>,
+    /// What runs once the notice is accepted.
+    pending: StoredValue<Option<Box<dyn FnOnce()>>, LocalStorage>,
+    /// A key kept from an earlier visit; held only once the notice is accepted.
+    remembered: StoredValue<Option<Saved>, LocalStorage>,
     key: StoredValue<Option<Key>, LocalStorage>,
     client: StoredValue<Rc<Qt>, LocalStorage>,
 }
@@ -115,12 +123,14 @@ impl AppState {
             ws: RwSignal::new(load(WS).unwrap_or_else(|| df_quotetrade_core::client::WS_URL.to_owned())),
             recv_window: RwSignal::new(load(RECV_WINDOW).and_then(|text| text.parse().ok()).unwrap_or(0)),
             wallet: RwSignal::new(None),
-            access: RwSignal::new(
-                saved.as_ref().map(|saved| Access { kind: saved.kind.clone(), user_id: saved.user_id }),
-            ),
+            access: RwSignal::new(None),
             revision: RwSignal::new(0),
             toasts: RwSignal::new(Vec::new()),
-            key: StoredValue::new_local(saved.as_ref().map(Saved::key)),
+            accepted: RwSignal::new(false),
+            notice: RwSignal::new(saved.is_some()),
+            pending: StoredValue::new_local(None),
+            remembered: StoredValue::new_local(saved),
+            key: StoredValue::new_local(None),
             client: StoredValue::new_local(Rc::new(Client::new(Web, clock, Creds::default()))),
         };
         app.rebuild();
@@ -172,10 +182,42 @@ impl AppState {
     pub fn set_key(&self, saved: Option<Saved>, remember: bool) {
         let kept = saved.as_ref().filter(|_| remember).and_then(|saved| serde_json::to_string(saved).ok());
         save(KEY, kept.as_deref());
+        self.remembered.set_value(None);
         self.access.set(saved.as_ref().map(|saved| Access { kind: saved.kind.clone(), user_id: saved.user_id }));
         self.key.set_value(saved.as_ref().map(Saved::key));
         self.rebuild();
         self.bump();
+    }
+
+    /// Runs `action` once the risk notice is accepted: now if it was accepted in this page load,
+    /// otherwise after the notice is shown and accepted.
+    pub fn gate(&self, action: impl FnOnce() + 'static) {
+        if self.accepted.get_untracked() {
+            action();
+        } else {
+            self.pending.set_value(Some(Box::new(action)));
+            self.notice.set(true);
+        }
+    }
+
+    /// The notice was accepted: holds a key remembered from an earlier visit, then runs what was waiting.
+    pub fn accept(&self) {
+        self.accepted.set(true);
+        self.notice.set(false);
+        let remembered = self.remembered.try_update_value(Option::take).flatten();
+        if let Some(saved) = remembered.filter(|_| !self.has_key()) {
+            self.set_key(Some(saved), true);
+        }
+        let action = self.pending.try_update_value(Option::take).flatten();
+        if let Some(action) = action {
+            action();
+        }
+    }
+
+    /// The notice was closed without accepting: nothing waiting runs and no remembered key is held.
+    pub fn decline(&self) {
+        self.notice.set(false);
+        self.pending.set_value(None);
     }
 
     pub fn bump(&self) {

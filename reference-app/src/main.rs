@@ -11,6 +11,7 @@ mod icons;
 mod keyboard;
 mod live;
 mod pages;
+mod sending;
 mod state;
 mod ui;
 mod wallet;

@@ -4140,7 +4140,7 @@ button.preset[aria-pressed="true"] {
 }
 
 .mk-h1 {
-  font-size: clamp(47px, 6.84vw, 108px);
+  font-size: clamp(40px, 5.6vw, 84px);
   font-weight: 500;
   line-height: 0.94;
   letter-spacing: -0.055em;
@@ -5304,7 +5304,7 @@ pre.calldata {
   .mk-h1 {
     grid-area: title;
     align-self: center;
-    font-size: clamp(42px, 11vw, 88px);
+    font-size: clamp(30px, 7.6vw, 64px);
   }
   .mk-lead {
     grid-area: lead;
@@ -5589,30 +5589,10 @@ html[data-modal] {
 
 .risk-head {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  margin-bottom: 16px;
-}
-
-.risk-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--mono);
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--short);
-}
-
-.risk-kicker::before {
-  content: "";
-  width: 6px;
-  height: 6px;
-  background: var(--short);
-  box-shadow: 0 0 0 3px rgba(255, 122, 138, 0.16), 0 0 10px rgba(255, 122, 138, 0.7);
-  animation: risk-pulse 1.8s ease-in-out infinite;
+  gap: 16px;
+  margin-bottom: 20px;
 }
 
 button.risk-x {
@@ -5641,7 +5621,7 @@ button.risk-x:hover {
 }
 
 .risk-title {
-  margin: 0 0 20px;
+  margin: 0;
   font-size: clamp(26px, 6vw, 34px);
   font-weight: 500;
   line-height: 1.06;
@@ -5848,10 +5828,6 @@ button.risk-go:disabled {
   40% { transform: scale(1.18); }
 }
 
-@keyframes risk-pulse {
-  50% { opacity: 0.45; }
-}
-
 @keyframes risk-sheet {
   from { transform: translateY(100%); }
 }
@@ -5895,7 +5871,6 @@ button.risk-go:disabled {
   .risk-backdrop,
   .risk-panel,
   .risk-item,
-  .risk-kicker::before,
   .risk-check.on .risk-box {
     animation: none;
   }
@@ -5952,5 +5927,50 @@ button.risk-go:disabled {
 
   .banner-copy {
     display: none;
+  }
+}
+
+/* ---- Note under a send button when this build does not send ---- */
+.send-off {
+  margin: 8px 0 0;
+  font-family: var(--mono);
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--short);
+}
+
+/* ---- Top bar name: the app's name with an unofficial tag under it ---- */
+.brand-name {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  line-height: 1;
+}
+
+.brand-tag {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+@media (max-width: 699px) {
+  .top {
+    column-gap: 12px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand-tag {
+    font-size: 8.5px;
+    letter-spacing: 0.08em;
+  }
+
+  .who button {
+    padding: 0 12px;
   }
 }

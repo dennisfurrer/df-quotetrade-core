@@ -38,14 +38,13 @@ pub fn Toasts() -> impl IntoView {
     }
 }
 
-/// Connect wallet button, or the connected wallet with a disconnect button. The button first opens
-/// the risk notice; the wallet is asked only after the notice is accepted.
+/// Connect wallet button, or the connected wallet with a disconnect button. The wallet is asked only
+/// after the risk notice is accepted.
 #[component]
 pub fn Connect() -> impl IntoView {
     let app = use_app();
     let busy = RwSignal::new(false);
-    let notice = RwSignal::new(false);
-    let connect = move |()| {
+    let connect = move || {
         busy.set(true);
         leptos::task::spawn_local(async move {
             match wallet::connect(None).await {
@@ -71,12 +70,11 @@ pub fn Connect() -> impl IntoView {
                 <button class="small ghost" on:click=disconnect>"Disconnect"</button>
             }.into_any(),
             None => view! {
-                <button class="primary small" disabled=move || busy.get() on:click=move |_| notice.set(true)>
+                <button class="primary small" disabled=move || busy.get() on:click=move |_| app.gate(connect)>
                     {move || if busy.get() { "Connecting" } else { "Connect wallet" }}
                 </button>
             }.into_any(),
         }}
-        <RiskNotice open=notice on_accept=connect />
     }
 }
 

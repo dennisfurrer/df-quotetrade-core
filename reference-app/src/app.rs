@@ -9,7 +9,7 @@ use crate::keyboard;
 use crate::live::Majors;
 use crate::pages::{Access, Funds, MarketPage, Markets, Portfolio, Settings};
 use crate::state::{AppState, Listing, use_listing};
-use crate::ui::{Connect, Logo, StatusBar, Toasts};
+use crate::ui::{Connect, Logo, RiskNotice, StatusBar, Toasts};
 
 /// The line under the top bar. Narrow screens scroll it as a ticker, so a second copy follows it.
 const BANNER: &str = "This is a work-in-progress reference application built only for testing & validation purposes. Do not use it for trading with real funds.";
@@ -30,7 +30,10 @@ pub fn App() -> impl IntoView {
                 <header class="top">
                     <A href="/" attr:class="brand" attr:aria-label="Markets">
                         <Logo />
-                        <span>"Quote.Trade"</span>
+                        <span class="brand-name">
+                            <span>"df-quotetrade"</span>
+                            <span class="brand-tag">"Unofficial reference app"</span>
+                        </span>
                     </A>
                     <nav class="nav" aria-label="Pages">
                         <A href="/" exact=true>"Markets"</A>
@@ -62,6 +65,7 @@ pub fn App() -> impl IntoView {
                 <StatusBar />
             </div>
             <Toasts />
+            <RiskNotice />
         </Router>
     }
 }

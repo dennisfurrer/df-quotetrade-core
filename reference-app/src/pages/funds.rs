@@ -48,6 +48,9 @@ fn Deposit() -> impl IntoView {
         async move { transfer::deposit_address(&*client, &asset).await.map_err(|error| describe(&error)) }
     });
     let send = move |_| {
+        if !crate::sending::ON {
+            return app.fail(crate::sending::OFF);
+        }
         let Some(Ok(found)) = found.get() else { return };
         let Some(to) = found.evm() else { return app.fail("The venue gave no EVM address") };
         let Ok(value) = Dec::parse(amount.get().trim()) else { return app.fail("Enter an amount") };
@@ -90,7 +93,8 @@ fn Deposit() -> impl IntoView {
                         <input inputmode="decimal" prop:value=move || amount.get() on:input=move |ev| amount.set(event_target_value(&ev)) />
                     </label>
                 </div>
-                <button disabled=move || busy.get() || app.wallet.get().is_none() on:click=send>"Send with the wallet on Ethereum"</button>
+                <button disabled=move || busy.get() || app.wallet.get().is_none() || !crate::sending::ON on:click=send>"Send with the wallet on Ethereum"</button>
+                <crate::sending::SendOff />
             </Show>
         </div>
     }
@@ -108,6 +112,9 @@ fn WithdrawOnChain() -> impl IntoView {
         transfer::polygon_withdraw(asset.get().trim(), value, 6)
     };
     let send = move |_| {
+        if !crate::sending::ON {
+            return app.fail(crate::sending::OFF);
+        }
         let Some(data) = data() else { return app.fail("Enter an amount with at most six decimals") };
         busy.set(true);
         leptos::task::spawn_local(async move {
@@ -133,7 +140,8 @@ fn WithdrawOnChain() -> impl IntoView {
             {move || data().map(|data| view! {
                 <pre class="calldata">{format!("to   {}\ndata 0x{}", POSITION_MANAGER.to_checksum(), df_quotetrade_core::utils::hex::encode(&data))}</pre>
             })}
-            <button disabled=move || busy.get() || app.wallet.get().is_none() on:click=send>"Request with the wallet on Polygon"</button>
+            <button disabled=move || busy.get() || app.wallet.get().is_none() || !crate::sending::ON on:click=send>"Request with the wallet on Polygon"</button>
+            <crate::sending::SendOff />
             <Show when=move || app.wallet.get().is_none()><p class="faint">"Connect the registered wallet first."</p></Show>
         </div>
     }
@@ -168,6 +176,9 @@ fn WithdrawByApi() -> impl IntoView {
         })
     };
     let send = move |_| {
+        if !crate::sending::ON {
+            return app.fail(crate::sending::OFF);
+        }
         let request = match request() {
             Ok(request) => request,
             Err(error) => return app.fail(error),
@@ -203,7 +214,8 @@ fn WithdrawByApi() -> impl IntoView {
                         <label class="field">"2FA code"<input inputmode="numeric" prop:value=move || code.get() on:input=move |ev| code.set(event_target_value(&ev)) /></label>
                     </div>
                     <label class="check"><input type="checkbox" prop:checked=move || sure.get() on:change=move |ev| sure.set(event_target_checked(&ev)) />"I mean to withdraw this amount"</label>
-                    <button disabled=move || !sure.get() on:click=send>"Request withdrawal"</button>
+                    <button disabled=move || !sure.get() || !crate::sending::ON on:click=send>"Request withdrawal"</button>
+                    <crate::sending::SendOff />
                     {move || answer.get().map(|text| view! { <p class="faint mono wrap">{text}</p> })}
                 </div>
             }.into_any(),
@@ -217,6 +229,9 @@ fn Staking() -> impl IntoView {
     let amount = RwSignal::new(String::new());
     let term = RwSignal::new(StakeTerm::Hours24);
     let run = move |stake: bool| {
+        if !crate::sending::ON {
+            return app.fail(crate::sending::OFF);
+        }
         let Some(account) = app.access.get_untracked().and_then(|access| access.user_id) else {
             return app.fail("The key's account id is not known");
         };
@@ -258,9 +273,10 @@ fn Staking() -> impl IntoView {
             </div>
             <label class="field">"USDC"<input inputmode="decimal" prop:value=move || amount.get() on:input=move |ev| amount.set(event_target_value(&ev)) /></label>
             <div class="row">
-                <button disabled=move || app.access.get().is_none() on:click=move |_| run(true)>"Stake"</button>
-                <button class="ghost" disabled=move || app.access.get().is_none() on:click=move |_| run(false)>"Redeem a 24-hour stake"</button>
+                <button disabled=move || app.access.get().is_none() || !crate::sending::ON on:click=move |_| run(true)>"Stake"</button>
+                <button class="ghost" disabled=move || app.access.get().is_none() || !crate::sending::ON on:click=move |_| run(false)>"Redeem a 24-hour stake"</button>
             </div>
+            <crate::sending::SendOff />
         </div>
     }
 }

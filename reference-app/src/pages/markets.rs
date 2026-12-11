@@ -107,8 +107,8 @@ pub fn Markets() -> impl IntoView {
             <section class="mk-hero">
                 <div class="mk-hero-copy">
                     <h1 class="mk-h1">
-                        <span>"Trade like"</span>
-                        <span class="dim">"a ghost."</span>
+                        <span>"Quote.Trade markets,"</span>
+                        <span class="dim">"read through the SDK."</span>
                     </h1>
                     <p class="mk-lead">
                         {move || match listing.0.with(Option::is_some) {
@@ -224,7 +224,7 @@ fn HeroQuote(symbol: Symbol) -> impl IntoView {
                 }}</li>
                 <li><span>"Smallest order"</span><span class="num">{smallest}</span></li>
             </ul>
-            <A href=href attr:class="qc-go">{format!("Trade {pair}")}{arrow()}</A>
+            <A href=href attr:class="qc-go">{format!("Open {pair}")}{arrow()}</A>
         </div>
     }
 }

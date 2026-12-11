@@ -666,6 +666,9 @@ fn Ticket(symbol: Symbol) -> impl IntoView {
     };
 
     let submit = move |_| {
+        if !crate::sending::ON {
+            return app.fail(crate::sending::OFF);
+        }
         let order = match order() {
             Ok(order) => order,
             Err(error) => return app.fail(error),
@@ -760,13 +763,14 @@ fn Ticket(symbol: Symbol) -> impl IntoView {
                 <label class="check"><input type="checkbox" prop:checked=move || unleveraged.get() on:change=move |ev| unleveraged.set(event_target_checked(&ev)) />"No leverage"</label>
             </div>
             {summary}
-            <button class=move || if buy.get() { "send buy" } else { "send sell" } disabled=move || busy.get() || too_small() on:click=submit>
+            <button class=move || if buy.get() { "send buy" } else { "send sell" } disabled=move || busy.get() || too_small() || !crate::sending::ON on:click=submit>
                 {move || match (busy.get(), buy.get()) {
                     (true, _) => "Sending".to_owned(),
                     (false, true) => format!("Buy {base}"),
                     (false, false) => format!("Sell {base}"),
                 }}
             </button>
+            <crate::sending::SendOff />
             {move || last.get().map(|text| view! { <p class="ticket-note">{text}</p> })}
             {move || request().map(|text| view! {
                 <details class="request">
@@ -856,6 +860,9 @@ fn ManagedCard(symbol: Symbol) -> impl IntoView {
     };
 
     let submit = move |_| {
+        if !crate::sending::ON {
+            return app.fail(crate::sending::OFF);
+        }
         let order = match order() {
             Ok(order) => order,
             Err(error) => return app.fail(error),
@@ -959,9 +966,10 @@ fn ManagedCard(symbol: Symbol) -> impl IntoView {
                 Ok(_) => ().into_any(),
                 Err(error) => view! { <p class="ticket-note">{error}</p> }.into_any(),
             }}
-            <button class=move || if buy.get() { "send buy" } else { "send sell" } disabled=move || busy.get() on:click=submit>
+            <button class=move || if buy.get() { "send buy" } else { "send sell" } disabled=move || busy.get() || !crate::sending::ON on:click=submit>
                 {move || if busy.get() { "Sending".to_owned() } else { "Place managed order".to_owned() }}
             </button>
+            <crate::sending::SendOff />
             {move || order().ok().and_then(|order| order.call().ok()).and_then(|call| {
                 let body = call.body_text()?;
                 let pretty = serde_json::from_str::<serde_json::Value>(&body).ok().and_then(|value| serde_json::to_string_pretty(&value).ok()).unwrap_or(body);

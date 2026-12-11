@@ -106,7 +106,7 @@ Keys: HMAC-SHA256 or HMAC-SHA512 (an API key, or a wallet session's secret), any
 
 ## Reference app
 
-`reference-app/` is a browser app on this crate, built with Leptos and Trunk: markets with logos, prices and the last 24 hours; a market page with candles, quotes by size, and a ticket for regular and API-managed orders; portfolio, funds, wallet sign-in and settings. It is deployed to https://quote.perps.at.
+`reference-app/` is a browser app on this crate, built with Leptos and Trunk: markets with logos, prices and the last 24 hours; a market page with candles, quotes by size, and a ticket for regular and API-managed orders; portfolio, funds, wallet sign-in and settings. It is deployed to https://quote.perps.at. The deployed build does not send anything: orders, deposits, withdrawals and staking show the request they would send, but stay off unless the app is built with `DF_QT_SEND` set (`DF_QT_SEND=1 just serve`).
 
 | Command | What it runs |
 |---|---|

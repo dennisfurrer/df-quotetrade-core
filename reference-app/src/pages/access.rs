@@ -112,9 +112,12 @@ fn ApiKey() -> impl IntoView {
             secret: secret.get().trim().to_owned(),
             algorithm: algorithm.get(),
         };
-        app.set_key(Some(saved), remember.get());
+        let remember = remember.get();
         secret.set(String::new());
-        app.toast("API key held", true);
+        app.gate(move || {
+            app.set_key(Some(saved), remember);
+            app.toast("API key held", true);
+        });
     };
     view! {
         <div class="card">
